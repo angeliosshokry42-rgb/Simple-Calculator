@@ -1,0 +1,86 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* جعل الصفحة في منتصف الشاشة وتلوين الخلفية */
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #1e1e24; /* خلفية داكنة مريحة للعين */
+}
+
+/* جسم الآلة الحاسبة الخارجي */
+.calculator {
+    background-color: #000000; /* لون أسود فخم لجسم الحاسبة */
+    padding: 25px;
+    border-radius: 20px;
+    box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.5);
+    width: 320px;
+}
+
+/* شاشة عرض الأرقام */
+#display {
+    width: 100%;
+    height: 70px;
+    background-color: #222;
+    border: none;
+    font-size: 32px;
+    text-align: right;
+    padding: 15px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    color: #fff; /* لون الأرقام أبيض */
+}
+
+/* تقسيم الأزرار على شكل شبكة (4 أعمدة) */
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+}
+
+/* التنسيق العام لجميع الأزرار */
+button {
+    padding: 18px;
+    font-size: 20px;
+    font-weight: 600;
+    border: none;
+    border-radius: 50%; /* أزرار دائرية احترافية مثل آيفون */
+    cursor: pointer;
+    background-color: #333333; /* لون الأزرار العادية رمادي غامق */
+    color: white;
+    transition: all 0.2s ease;
+}
+
+/* تأثير عند تمرير الماوس فوق الأزرار */
+button:hover {
+    background-color: #444444;
+}
+
+/* تلوين أزرار العمليات (العمود الأخير) باللون البرتقالي */
+button:nth-child(4n), button:nth-child(16) {
+    background-color: #ff9f0a;
+    color: white;
+}
+
+button:nth-child(4n):hover, button:nth-child(16):hover {
+    background-color: #cc7f08;
+}
+
+/* تأثير عند الضغط على الزر */
+button:active {
+    transform: scale(0.92);
+}
+
+/* تنسيق خاص لزر الصفر (0) ليأخذ مساحة زرين */
+.zero {
+    grid-column: span 2;
+    border-radius: 30px; /* شكل بيضاوي متناسق */
+    text-align: left;
+    padding-left: 30px;
+}
